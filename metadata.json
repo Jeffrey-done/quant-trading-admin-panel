@@ -1,0 +1,6 @@
+{
+  "name": "Quant Trading Admin Panel",
+  "description": "加密货币量化交易系统的管理员配置面板，提供实盘开关切换、API凭证管理、多账户管理、风控及策略参数设置",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
